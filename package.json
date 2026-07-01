@@ -1,0 +1,13 @@
+{
+  "name": "bhagwati-enterprise",
+  "version": "1.0.0",
+  "description": "Bhagwati Enterprise — public website + internal Customer Intelligence CRM",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
